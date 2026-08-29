@@ -1,0 +1,30 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="40" y1="40" x2="1240" y2="680" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A855F7" stop-opacity="0.45"/>
+      <stop offset="0.55" stop-color="#22D3EE" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0.4"/>
+    </linearGradient>
+    <radialGradient id="r" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 210) rotate(35) scale(520 360)">
+      <stop stop-color="#22D3EE" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" rx="36" fill="#09090B"/>
+  <rect x="40" y="40" width="1200" height="640" rx="28" fill="url(#g)" opacity="0.12"/>
+  <rect x="40" y="40" width="1200" height="640" rx="28" stroke="white" stroke-opacity="0.08"/>
+  <path d="M80 120h1120" stroke="white" stroke-opacity="0.08"/>
+  <circle cx="92" cy="92" r="7" fill="white" fill-opacity="0.14"/>
+  <circle cx="118" cy="92" r="7" fill="white" fill-opacity="0.10"/>
+  <circle cx="144" cy="92" r="7" fill="white" fill-opacity="0.08"/>
+  <g opacity="0.9">
+    <rect x="84" y="154" width="410" height="22" rx="11" fill="white" fill-opacity="0.08"/>
+    <rect x="84" y="188" width="520" height="14" rx="7" fill="white" fill-opacity="0.06"/>
+    <rect x="84" y="214" width="480" height="14" rx="7" fill="white" fill-opacity="0.06"/>
+    <rect x="84" y="270" width="250" height="36" rx="18" fill="white" fill-opacity="0.10"/>
+    <rect x="346" y="270" width="200" height="36" rx="18" fill="white" fill-opacity="0.06"/>
+    <rect x="84" y="330" width="720" height="320" rx="22" fill="white" fill-opacity="0.04" stroke="white" stroke-opacity="0.08"/>
+    <rect x="828" y="330" width="364" height="320" rx="22" fill="white" fill-opacity="0.04" stroke="white" stroke-opacity="0.08"/>
+  </g>
+  <rect x="828" y="330" width="364" height="320" rx="22" fill="url(#r)" opacity="0.55"/>
+</svg>

@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-zinc-950 font-sans text-zinc-100 antialiased;
+    text-rendering: optimizeLegibility;
+    font-feature-settings: 'ss01' 1, 'cv11' 1;
+  }
+
+  ::selection {
+    background: rgba(168, 85, 247, 0.35);
+  }
+
+  a {
+    @apply underline-offset-4;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    * {
+      animation-duration: 1ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 1ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer utilities {
+  .bg-grid {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+
+  .bg-noise {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.25'/%3E%3C/svg%3E");
+    background-size: 160px 160px;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-fuchsia-300 via-violet-300 to-cyan-200 bg-clip-text text-transparent;
+  }
+
+  .border-soft {
+    @apply border border-white/10;
+  }
+
+  .card-surface {
+    @apply border-soft bg-white/[0.035] backdrop-blur-xl;
+    box-shadow:
+      0 0 0 1px rgba(255, 255, 255, 0.02) inset,
+      0 22px 70px -40px rgba(0, 0, 0, 0.65);
+  }
+
+  .glass {
+    @apply border-soft bg-white/[0.035] backdrop-blur-xl;
+    box-shadow:
+      0 0 0 1px rgba(255, 255, 255, 0.03) inset,
+      0 30px 90px -55px rgba(168, 85, 247, 0.65);
+  }
+
+  .ring-glow {
+    box-shadow:
+      0 0 0 1px rgba(255, 255, 255, 0.10),
+      0 18px 70px -35px rgba(168, 85, 247, 0.55),
+      0 18px 70px -45px rgba(34, 211, 238, 0.32);
+  }
+
+  .motion-smooth {
+    @apply transition-[transform,opacity,background-color,border-color,box-shadow,filter] duration-300 ease-out;
+  }
+
+  .animated-aurora {
+    background-size: 200% 200%;
+    animation: aurora 12s ease-in-out infinite;
+    will-change: background-position;
+  }
+
+  @keyframes aurora {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+
+  @keyframes pulseGlow {
+    0% {
+      transform: translateY(0) scale(1);
+      box-shadow:
+        0 0 0 1px rgba(255, 255, 255, 0.10),
+        0 18px 70px -38px rgba(168, 85, 247, 0.35),
+        0 18px 70px -46px rgba(34, 211, 238, 0.24);
+    }
+    60% {
+      transform: translateY(-2px) scale(1.01);
+      box-shadow:
+        0 0 0 1px rgba(255, 255, 255, 0.14),
+        0 22px 90px -44px rgba(168, 85, 247, 0.62),
+        0 22px 90px -56px rgba(34, 211, 238, 0.42);
+    }
+    100% {
+      transform: translateY(0) scale(1);
+      box-shadow:
+        0 0 0 1px rgba(255, 255, 255, 0.10),
+        0 18px 70px -38px rgba(168, 85, 247, 0.35),
+        0 18px 70px -46px rgba(34, 211, 238, 0.24);
+    }
+  }
+
+  .pulse-glow {
+    animation: pulseGlow 950ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}

@@ -1,0 +1,25 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE" stop-opacity="0.35"/>
+      <stop offset="0.5" stop-color="#A855F7" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" rx="36" fill="#09090B"/>
+  <rect width="1280" height="720" rx="36" fill="url(#g)" opacity="0.12"/>
+  <rect x="40" y="40" width="1200" height="640" rx="28" stroke="white" stroke-opacity="0.08"/>
+  <rect x="84" y="92" width="380" height="24" rx="12" fill="white" fill-opacity="0.08"/>
+  <rect x="84" y="140" width="540" height="14" rx="7" fill="white" fill-opacity="0.06"/>
+  <g opacity="0.9">
+    <rect x="84" y="200" width="360" height="190" rx="22" fill="white" fill-opacity="0.04" stroke="white" stroke-opacity="0.08"/>
+    <rect x="468" y="200" width="360" height="190" rx="22" fill="white" fill-opacity="0.04" stroke="white" stroke-opacity="0.08"/>
+    <rect x="852" y="200" width="340" height="190" rx="22" fill="white" fill-opacity="0.04" stroke="white" stroke-opacity="0.08"/>
+    <rect x="84" y="414" width="720" height="246" rx="22" fill="white" fill-opacity="0.04" stroke="white" stroke-opacity="0.08"/>
+    <rect x="828" y="414" width="364" height="246" rx="22" fill="white" fill-opacity="0.04" stroke="white" stroke-opacity="0.08"/>
+  </g>
+  <g opacity="0.65">
+    <path d="M118 610c90-120 200-80 270-150 60-60 120-150 240-70 120 80 170 10 210-30" stroke="#22D3EE" stroke-opacity="0.65" stroke-width="8" stroke-linecap="round"/>
+    <path d="M118 590c90-120 200-80 270-150 60-60 120-150 240-70 120 80 170 10 210-30" stroke="#A855F7" stroke-opacity="0.55" stroke-width="8" stroke-linecap="round"/>
+  </g>
+</svg>
